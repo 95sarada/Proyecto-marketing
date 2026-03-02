@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    <title>Iniciar Sesion</title>
+</head>
+<body>
+
+<!--Encabezado-->    
+<nav class="navbar-container">
+    <div class="menu" onclick="toggleMenu()" style="cursor: pointer;">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <div class="streetline">
+        <a href="index.html">
+        <img src="../imagenes/Logos_de_web/logo.png" alt="Logo">
+        </a>
+    </div>
+
+<div id="sideMenu" class="sidebar">
+    <div class="sidebar-header">
+        <i class="fa-solid fa-xmark" onclick="toggleMenu()"></i>
+    </div>
+    <nav class="sidebar-nav">
+        <ul>
+            <li class="categoria">MUJERES</li>
+            <li class="sub-categoria"><a href="index_mujer_ropa.html">Ropa</a></li>
+            <li class="sub-categoria"><a href="index_mujer_calzado.html">Calzado</a></li>
+            <li class="categoria">HOMBRES</li>
+            <li class="sub-categoria"><a href="index-hombre-ropa.html">Ropa</a></li>
+            <li class="sub-categoria"><a href="index-hombre-ropa.html">Calzado</a></li>
+            <li class="categoria">NIÑOS</li>
+            <li class="sub-categoria"><a href="index_niños_ropa.html">Ropa</a></li>
+            <li class="sub-categoria"><a href="index_niños_calzado.html">Calzado</a></li>
+            <li class="categoria"><a href="index_marcas.html">MARCAS</a></li>
+        </ul>
+    </nav>
+</div>
+
+<div id="overlay" class="menu-overlay" onclick="toggleMenu()"></div>
+
+    <div class="right-corner">
+        <div class="buscar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <span>BUSCAR</span>
+        </div>
+    </div>
+</nav>
+
+<!--Cuerpo-->
+<main class="carrito-container">
+    <div class="carrito-header-title">
+        <h2>CARRITO</h2>
+    </div>
+
+    <section class="producto-principal">
+        <h3 class="producto-nombre">ABRIGO DE LONA IMPERMEABLE</h3>
+        
+        <div class="producto-flex">
+            <div class="producto-imagen-caja">
+                <img src="../imagenes/carrito/imagen1.avif" alt="Abrigo">
+            </div>
+            
+            <div class="producto-info-derecha">
+                <div class="precio-caja">200€</div>
+            </div>
+        </div>
+
+        <div class="acciones-producto">
+            <button class="btn-eliminar"><i class="fa-solid fa-trash-can"></i></button>
+            <div class="selector-cantidad">
+                <button class="btn-qty">-</button>
+                <input type="text" value="1" readonly>
+                <button class="btn-qty">+</button>
+            </div>
+        </div>
+    </section>
+
+    <hr class="separador-seccion">
+
+    <section class="recomendados-seccion">
+        <h4>Recomendado para ti</h4>
+        <div class="grid-recomendados">
+            <div class="item-rec">
+                <img src="../imagenes/carrito/imagen2.avif" alt="Pullover">
+                <p>Pullover Plegable</p>
+                <span>350 €</span>
+            </div>
+            <div class="item-rec">
+                <img src="../imagenes/carrito/imagen2.avif" alt="Shell jacket">
+                <p>Shell impermeable jacket</p>
+                <span>180 €</span>
+            </div>
+            <div class="item-rec">
+                <img src="../imagenes/calzado_de_hombre_8.3/imagen9.webp" alt="TBM Tee">
+                <p>TBM Tee</p>
+                <span>40 €</span>
+            </div>
+            <div class="item-rec">
+                <img src="../imagenes/carrito/imagen4.avif" alt="Gorra">
+                <p>Camisa streetline</p>
+                <span>45 €</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="resumen-final">
+        <h4>Resumen del pedido:</h4>
+        <div class="resumen-fila">
+            <span>Subtotal: [1 Producto]</span>
+            <span>1</span>
+        </div>
+        <div class="resumen-fila">
+            <span>Envío estimado</span>
+            <span>Gratis</span>
+        </div>
+        <div class="resumen-fila total-negrita">
+            <span>Total del pedido</span>
+            <span>200 €</span>
+        </div>
+        <button class="btn-confirmar-pedido">CONFIRMAR PEDIDO</button>
+    </section>
+</main>
+
+
+<!--Pie de pagina-->
+<footer class="pie_pagina">
+    <div class="logos-izquierda">
+        <img src="../imagenes/Iconos/redes_sociales/face.png" alt="Logo Izquierda" class="logo-img">
+        <img src="../imagenes/Iconos/redes_sociales/insta.png" alt="Logo Izquierda" class="logo-img">
+        <img src="../imagenes/Iconos/redes_sociales/linke.png" alt="Logo Izquierda" class="logo-img">
+        <img src="../imagenes/Iconos/redes_sociales/tiktok.png" alt="Logo Izquierda" class="logo-img">
+    </div>
+    <div class="logo-derecha">
+        <img src="../imagenes/Logos_de_web/logo.png" alt="Logo Derecha" class="logo-img">
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

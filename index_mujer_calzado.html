@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar Design</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<!--Encabezado-->    
+<nav class="navbar-container">
+    <div class="menu" onclick="toggleMenu()" style="cursor: pointer;">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <div class="streetline">
+        <a href="index.html">
+        <img src="../imagenes/Logos_de_web/logo.png" alt="Logo"></a>
+    </div>
+
+<div id="sideMenu" class="sidebar">
+    <div class="sidebar-header">
+        <i class="fa-solid fa-xmark" onclick="toggleMenu()"></i>
+    </div>
+    <nav class="sidebar-nav">
+        <ul>
+            <li class="categoria">MUJERES</li>
+            <li class="sub-categoria"><a href="index_mujer_ropa.html">Ropa</a></li>
+            <li class="sub-categoria"><a href="index_mujer_calzado.html">Calzado</a></li>
+            <li class="categoria">HOMBRES</li>
+            <li class="sub-categoria"><a href="index-hombre-ropa.html">Ropa</a></li>
+            <li class="sub-categoria"><a href="index-hombre-ropa.html">Calzado</a></li>
+            <li class="categoria">NIÑOS</li>
+            <li class="sub-categoria"><a href="index_niños_ropa.html">Ropa</a></li>
+            <li class="sub-categoria"><a href="index_niños_calzado.html">Calzado</a></li>
+            <li class="categoria"><a href="index_marcas.html">MARCAS</a></li>
+        </ul>
+    </nav>
+</div>
+
+<div id="overlay" class="menu-overlay" onclick="toggleMenu()"></div>
+    <div class="right-corner">
+        <div class="buscar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <span>BUSCAR</span>
+        </div>
+    </div>
+</nav>
+
+<!--cuerpo -->
+
+<div class="seccion-images">
+
+    <div class="caja-imagen">
+    <a href="index_mujer_ropa.html">
+        <img src="../imagenes/ropa_de_mujer_7.2/IMAGEN2.png" alt="Mujer">
+        <div class="texto-interno">ROPA</div>
+    </a>
+</div>
+
+ <div class="caja-imagen">
+    <a href="index_mujer_calzado.html">
+        <img src="../imagenes/calzado_de_mujer_7.3/IMAGEN 1.png" alt="Mujer">
+        <div class="texto-interno">CALZADO</div>
+    </a>
+</div>
+   
+</div>
+
+
+
+<!--Pie de pagina-->
+<footer class="pie_hombre">
+    <div class="logos-izquierda">
+        <img src="../imagenes/Iconos/redes_sociales/face.png" alt="Logo Izquierda" class="logo-img">
+        <img src="../imagenes/Iconos/redes_sociales/insta.png" alt="Logo Izquierda" class="logo-img">
+        <img src="../imagenes/Iconos/redes_sociales/linke.png" alt="Logo Izquierda" class="logo-img">
+        <img src="../imagenes/Iconos/redes_sociales/tiktok.png" alt="Logo Izquierda" class="logo-img">
+    </div>
+    <div class="logo-derecha">
+        <img src="../imagenes/Logos_de_web/logo.png" alt="Logo Derecha" class="logo-img">
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

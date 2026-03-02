@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar Design</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<!--Encabezado-->    
+<nav class="navbar-container">
+    <div class="menu" onclick="toggleMenu()" style="cursor: pointer;">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <div class="streetline">
+        <img src="../imagenes/Logos_de_web/logo.png" alt="Logo">
+    </div>
+
+<div id="sideMenu" class="sidebar">
+    <div class="sidebar-header">
+        <i class="fa-solid fa-xmark" onclick="toggleMenu()"></i>
+    </div>
+    <nav class="sidebar-nav">
+        <ul>
+            <li class="categoria">MUJERES</li>
+            <li class="sub-categoria"><a href="index_mujer_ropa.html">Ropa</a></li>
+            <li class="sub-categoria"><a href="index_mujer_calzado.html">Calzado</a></li>
+            <li class="categoria">HOMBRES</li>
+            <li class="sub-categoria"><a href="index-hombre-ropa.html">Ropa</a></li>
+            <li class="sub-categoria"><a href="index-hombre-ropa.html">Calzado</a></li>
+            <li class="categoria">NIÑOS</li>
+            <li class="sub-categoria"><a href="index_niños_ropa.html">Ropa</a></li>
+            <li class="sub-categoria"><a href="index_niños_calzado.html">Calzado</a></li>
+            <li class="categoria"><a href="index_marcas.html">MARCAS</a></li>
+        </ul>
+    </nav>
+</div>
+
+<div id="overlay" class="menu-overlay" onclick="toggleMenu()"></div>
+
+    <div class="right-corner">
+        <div class="registro">
+            <a href="index-iniciar-sesion.html" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; align-items: center;">
+                <i class="fa-solid fa-user-plus"></i>
+                <span>REGISTRO</span>
+            </a>
+        </div>
+
+        <div class="buscar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <span>BUSCAR</span>
+        </div>
+
+        <div class="carrito">
+            <a href="carrito.html" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; align-items: center;">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span>CARRITO</span>
+            </a>
+        </div>
+    </div>
+</nav>
+
+<!--Cuerpo de la web-->
+<!--Carrusel-->
+<div class="carrusel">
+    <div class="carrusel-images">
+        <img src="../imagenes/Homepage/magenes_del_carrusel/imagen1.png" alt="1">
+        <img src="../imagenes/Homepage/magenes_del_carrusel/imagen2.jpg" alt="2">
+        <img src="../imagenes/Homepage/magenes_del_carrusel/imagen3.jpg" alt="3">
+        <img src="../imagenes/Homepage/magenes_del_carrusel/imagen4.jpg" alt="4"> 
+
+        <img src="../imagenes/Homepage/magenes_del_carrusel/imagen1.png" alt="1">
+        <img src="../imagenes/Homepage/magenes_del_carrusel/imagen2.jpg" alt="2">
+        <img src="../imagenes/Homepage/magenes_del_carrusel/imagen3.jpg" alt="3">
+        <img src="../imagenes/Homepage/magenes_del_carrusel/imagen4.jpg" alt="4">
+    </div>
+</div>
+
+<!--Secciones-->
+<div class="seccion-images">
+    
+    <a href="index-hombre.html">
+        <div class="caja-imagen">
+            <img src="../imagenes/Homepage/secciones_debajo_del_carrusel/hombre.jpg" alt="Hombre">
+            <div class="texto-interno">HOMBRE</div>
+        </div>
+    </a>
+
+    <div class="caja-imagen">
+    <a href="index_mujer.html">
+        <img src="../imagenes/Homepage/secciones_debajo_del_carrusel/mujer.jpg" alt="Mujer">
+        <div class="texto-interno">MUJER</div>
+    </a>
+</div>
+
+    <div class="caja-imagen">
+        <a href="index-niños.html">
+        <img src="../imagenes/Homepage/secciones_debajo_del_carrusel/niños.jpg" alt="Niños">
+        <div class="texto-interno">NIÑOS</div>
+        </a>
+    </div>
+
+</div>
+
+<!--Informacion-->
+<a href="atencion-cliente.html"><h5 style="padding-left: 30px; padding-top: 50px;">ATENCION AL CLIENTE Y CONTACTANOS</h5></a>
+<a href="index-marcas.html"><h5 style="padding-left: 30px; padding-top: 8px;">MARCAS</h5></a>
+<a href="cookies.html"><h5 style="padding-left: 30px; padding-top: 8px; padding-bottom: 15px;">POLITICAS DE PRIVACIDAD Y COOKIES</h5></a>
+
+<!--Pie de pagina-->
+<footer class="pie_pagina">
+    <div class="logos-izquierda">
+        <img src="../imagenes/Iconos/redes_sociales/face.png" alt="Logo Izquierda" class="logo-img">
+        <img src="../imagenes/Iconos/redes_sociales/insta.png" alt="Logo Izquierda" class="logo-img">
+        <img src="../imagenes/Iconos/redes_sociales/linke.png" alt="Logo Izquierda" class="logo-img">
+        <img src="../imagenes/Iconos/redes_sociales/tiktok.png" alt="Logo Izquierda" class="logo-img">
+    </div>
+    <div class="logo-derecha">
+        <img src="../imagenes/Logos_de_web/logo.png" alt="Logo Derecha" class="logo-img">
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

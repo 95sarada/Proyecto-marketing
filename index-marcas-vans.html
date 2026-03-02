@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar Design</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<!--Encabezado-->    
+<nav class="navbar-container">
+    <div class="menu" onclick="toggleMenu()" style="cursor: pointer;">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <div class="streetline">
+        <a href="index.html">
+        <img src="../imagenes/Logos_de_web/logo.png" alt="Logo"></a>
+    </div>
+
+<div id="sideMenu" class="sidebar">
+    <div class="sidebar-header">
+        <i class="fa-solid fa-xmark" onclick="toggleMenu()"></i>
+    </div>
+    <nav class="sidebar-nav">
+        <ul>
+            <li class="categoria">MUJERES</li>
+            <li class="sub-categoria"><a href="index_mujer_ropa.html">Ropa</a></li>
+            <li class="sub-categoria"><a href="index_mujer_calzado.html">Calzado</a></li>
+            <li class="categoria">HOMBRES</li>
+            <li class="sub-categoria"><a href="index-hombre-ropa.html">Ropa</a></li>
+            <li class="sub-categoria"><a href="index-hombre-ropa.html">Calzado</a></li>
+            <li class="categoria">NIÑOS</li>
+            <li class="sub-categoria"><a href="index_niños_ropa.html">Ropa</a></li>
+            <li class="sub-categoria"><a href="index_niños_calzado.html">Calzado</a></li>
+            <li class="categoria"><a href="index_marcas.html">MARCAS</a></li>
+        </ul>
+    </nav>
+</div>
+
+<div id="overlay" class="menu-overlay" onclick="toggleMenu()"></div>
+
+    <div class="right-corner">
+        <div class="buscar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <span>BUSCAR</span>
+        </div>
+
+        <div class="carrito">
+            <a href="carrito.html" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; align-items: center;">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span>CARRITO</span>
+            </a>
+        </div>
+    </div>
+</nav>
+
+<!-- CUERPO -->
+<div style="width: 100%; margin: 0; padding: 0 5%; box-sizing: border-box;">
+        <div
+            style="border: 1px solid black; padding: 10px; margin: 0 0 20px 0; font-weight: bold; text-transform: uppercase;">
+           UGG
+        </div>
+
+
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; width: 100%;">
+
+            <div class="product-item" style="width: 100%;">
+
+                <div style="position: relative; aspect-ratio: 3/4; overflow: hidden; background-color: #f4f4f4;">
+                    <img src="../imagenes/marcas_10.6/IMAGEN 1.webp" alt="Phoenix Fleece"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                    <div
+                        style="position: absolute; bottom: 10px; right: 10px; border: 1.5px solid red; border-radius: 50%; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; color: red; background: white; font-weight: bold; cursor: pointer;">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                </div>
+                <div style="padding: 10px; font-size: 14px; line-height: 1.4;">
+                    <strong>Pantalon tasma </strong><br>
+                    64.99 €<br>
+
+                      <div style="display: flex; gap: 4px; margin-top: 8px;">
+                        <div class="size-box">S</div>
+                        <div class="size-box">M</div>
+                        <div class="size-box">L</div>
+                    </div>
+
+
+
+                    <div style="display: flex; gap: 4px; margin-top: 6px;">
+                        <div class="color-box" style="background: #333;"></div>
+                        <div class="color-box" style="background: #999;"></div>
+                        <div class="color-box" style="background: #fff;"></div>
+                        <div class="color-box" style="background: #b11;"></div>
+                        <div class="color-box" style="background: #1a4a8d;"></div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="product-item" style="width: 100%;">
+                <div style="position: relative; aspect-ratio: 3/4; overflow: hidden; background-color: #f4f4f4;">
+                    <img src="../imagenes/marcas_10.6/IMAGEN 2.webp" alt="Retro Wordmark"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                    <div
+                        style="position: absolute; bottom: 10px; right: 10px; border: 1.5px solid red; border-radius: 50%; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; color: red; background: white; font-weight: bold; cursor: pointer;">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                </div>
+                <div style="padding: 10px; font-size: 14px; line-height: 1.4;">
+                    <strong>Mujer chaqueta mariene </strong><br>
+                    75.00 €<br>
+
+                    <div style="display: flex; gap: 4px; margin-top: 8px;">
+                        <div class="size-box">S</div>
+                        <div class="size-box">M</div>
+                        <div class="size-box">L</div>
+                    </div>
+
+
+                    <div style="display: flex; gap: 4px; margin-top: 6px;">
+                        <div class="color-box" style="background: #333;"></div>
+                        <div class="color-box" style="background: #999;"></div>
+                        <div class="color-box" style="background: #fff;"></div>
+                        <div class="color-box" style="background: #b11;"></div>
+                        <div class="color-box" style="background: #1a4a8d;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-item" style="width: 100%;">
+                <div style="position: relative; aspect-ratio: 3/4; overflow: hidden; background-color: #f4f4f4;">
+                    <img src="../imagenes/marcas_10.6/IMAGEN 3.webp" alt="Tobe x Reebok"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                    <div
+                        style="position: absolute; bottom: 10px; right: 10px; border: 1.5px solid red; border-radius: 50%; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; color: red; background: white; font-weight: bold; cursor: pointer;">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                </div>
+                <div style="padding: 10px; font-size: 14px; line-height: 1.4;">
+                    <strong>Unisex acolchada</strong><br>
+                    170.00 €<br>
+
+                    <div style="display: flex; gap: 4px; margin-top: 8px;">
+                        <div class="size-box">S</div>
+                        <div class="size-box">M</div>
+                        <div class="size-box">L</div>
+                    </div>
+
+
+                    <div style="display: flex; gap: 4px; margin-top: 6px;">
+                        <div class="color-box" style="background: #333;"></div>
+                        <div class="color-box" style="background: #999;"></div>
+                        <div class="color-box" style="background: #fff;"></div>
+                        <div class="color-box" style="background: #b11;"></div>
+                        <div class="color-box" style="background: #1a4a8d;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-item" style="width: 100%;">
+                <div style="position: relative; aspect-ratio: 3/4; overflow: hidden; background-color: #f4f4f4;">
+                    <img src="../imagenes/marcas_10.6/IMAGEN 4.webp" alt="Sophisticated Pleasure"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                    <div
+                        style="position: absolute; bottom: 10px; right: 10px; border: 1.5px solid red; border-radius: 50%; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; color: red; background: white; font-weight: bold; cursor: pointer;">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                </div>
+                <div style="padding: 10px; font-size: 14px; line-height: 1.4;">
+                    <strong>Zuecos nobuk </strong><br>
+                    39 €<br>
+
+                    <div style="display: flex; gap: 4px; margin-top: 8px;">
+                        <div class="size-box">36-37</div>
+                        <div class="size-box">38-39</div>
+                        <div class="size-box">40-41</div>
+                    </div>
+
+
+                    <div style="display: flex; gap: 4px; margin-top: 6px;">
+                        <div class="color-box" style="background: #333;"></div>
+                        <div class="color-box" style="background: #999;"></div>
+                        <div class="color-box" style="background: #fff;"></div>
+                        <div class="color-box" style="background: #b11;"></div>
+                        <div class="color-box" style="background: #1a4a8d;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-item" style="width: 100%;">
+                <div style="position: relative; aspect-ratio: 3/4; overflow: hidden; background-color: #f4f4f4;">
+                    <img src="../imagenes/marcas_10.6/IMAGEN 5.webp" alt="Chaqueta"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                    <div
+                        style="position: absolute; bottom: 10px; right: 10px; border: 1.5px solid red; border-radius: 50%; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; color: red; background: white; font-weight: bold; cursor: pointer;">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                </div>
+                <div style="padding: 10px; font-size: 14px; line-height: 1.4;">
+                    <strong>Classic ultra mini plains</strong><br>
+                    150 €<br>
+
+                  <div style="display: flex; gap: 4px; margin-top: 8px;">
+                        <div class="size-box">36-37</div>
+                        <div class="size-box">38-39</div>
+                        <div class="size-box">40-41</div>
+                    </div>
+
+
+                    <div style="display: flex; gap: 4px; margin-top: 6px;">
+                        <div class="color-box" style="background: #333;"></div>
+                        <div class="color-box" style="background: #999;"></div>
+                        <div class="color-box" style="background: #fff;"></div>
+                        <div class="color-box" style="background: #b11;"></div>
+                        <div class="color-box" style="background: #1a4a8d;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-item" style="width: 100%;">
+                <div style="position: relative; aspect-ratio: 3/4; overflow: hidden; background-color: #f4f4f4;">
+                    <img src="../imagenes/marcas_10.6/IMAGEN 6.webp" alt="Jordan Brooklyn"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                    <div
+                        style="position: absolute; bottom: 10px; right: 10px; border: 1.5px solid red; border-radius: 50%; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; color: red; background: white; font-weight: bold; cursor: pointer;">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                </div>
+                <div style="padding: 10px; font-size: 14px; line-height: 1.4;">
+                    <strong>Botas bailey bow ll </strong><br>
+                    79.99 €<br>
+
+                  <div style="display: flex; gap: 4px; margin-top: 8px;">
+                        <div class="size-box">36-37</div>
+                        <div class="size-box">38-39</div>
+                        <div class="size-box">40-41</div>
+                    </div>
+
+                    <div style="display: flex; gap: 4px; margin-top: 6px;">
+                        <div class="color-box" style="background: #333;"></div>
+                        <div class="color-box" style="background: #999;"></div>
+                        <div class="color-box" style="background: #fff;"></div>
+                        <div class="color-box" style="background: #b11;"></div>
+                        <div class="color-box" style="background: #1a4a8d;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-item" style="width: 100%;">
+                <div style="position: relative; aspect-ratio: 3/4; overflow: hidden; background-color: #f4f4f4;">
+                    <img src="../imagenes/marcas_10.6/IMAGEN 7.webp" alt="Sudadera"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                    <div
+                        style="position: absolute; bottom: 10px; right: 10px; border: 1.5px solid red; border-radius: 50%; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; color: red; background: white; font-weight: bold; cursor: pointer;">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                </div>
+                <div style="padding: 10px; font-size: 14px; line-height: 1.4;">
+                    <strong>Mujer plantilla piel de oveja </strong><br>
+                    35.00 €<br>
+
+                    <div style="display: flex; gap: 4px; margin-top: 8px;">
+                        <div class="size-box">S</div>
+                        <div class="size-box">M</div>
+                        <div class="size-box">L</div>
+                    </div>
+
+                    <div style="display: flex; gap: 4px; margin-top: 6px;">
+                        <div class="color-box" style="background: #333;"></div>
+                        <div class="color-box" style="background: #999;"></div>
+                        <div class="color-box" style="background: #fff;"></div>
+                        <div class="color-box" style="background: #b11;"></div>
+                        <div class="color-box" style="background: #1a4a8d;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-item" style="width: 100%;">
+                <div style="position: relative; aspect-ratio: 3/4; overflow: hidden; background-color: #f4f4f4;">
+                    <img src="../imagenes/marcas_10.6/IMAGEN 8.webp" alt="Short"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                    <div
+                        style="position: absolute; bottom: 10px; right: 10px; border: 1.5px solid red; border-radius: 50%; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; color: red; background: white; font-weight: bold; cursor: pointer;">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                </div>
+                <div style="padding: 10px; font-size: 14px; line-height: 1.4;">
+                    <strong>Gorra logo UGG</strong><br>
+                    55 €<br>
+
+                    <div style="display: flex; gap: 4px; margin-top: 8px;">
+                        <div class="size-box">S</div>
+                        <div class="size-box">M</div>
+                        <div class="size-box">L</div>
+                    </div>
+
+                    <div style="display: flex; gap: 4px; margin-top: 6px;">
+                        <div class="color-box" style="background: #333;"></div>
+                        <div class="color-box" style="background: #999;"></div>
+                        <div class="color-box" style="background: #fff;"></div>
+                        <div class="color-box" style="background: #b11;"></div>
+                        <div class="color-box" style="background: #1a4a8d;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-item" style="width: 100%;">
+                <div style="position: relative; aspect-ratio: 3/4; overflow: hidden; background-color: #f4f4f4;">
+                    <img src="../imagenes/marcas_10.6/IMAGEN 9.avif" alt="Novalis"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                    <div
+                        style="position: absolute; bottom: 10px; right: 10px; border: 1.5px solid red; border-radius: 50%; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; color: red; background: white; font-weight: bold; cursor: pointer;">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                </div>
+                <div style="padding: 10px; font-size: 14px; line-height: 1.4;">
+                    <strong>Quinlin logo quarter </strong><br>
+                    45 €<br>
+
+                    <div style="display: flex; gap: 4px; margin-top: 8px;">
+                        <div class="size-box">S</div>
+                        <div class="size-box">M</div>
+                        <div class="size-box">L</div>
+                    </div>
+
+                    <div style="display: flex; gap: 4px; margin-top: 6px;">
+                        <div class="color-box" style="background: #333;"></div>
+                        <div class="color-box" style="background: #999;"></div>
+                        <div class="color-box" style="background: #fff;"></div>
+                        <div class="color-box" style="background: #b11;"></div>
+                        <div class="color-box" style="background: #1a4a8d;"></div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+        </div>
+    </div>
+    <!--Pie de pagina-->
+    <footer class="pie_hombre">
+        <div class="logos-izquierda">
+            <img src="../imagenes/Iconos/redes_sociales/face.png" alt="Logo Izquierda" class="logo-img">
+            <img src="../imagenes/Iconos/redes_sociales/insta.png" alt="Logo Izquierda" class="logo-img">
+            <img src="../imagenes/Iconos/redes_sociales/linke.png" alt="Logo Izquierda" class="logo-img">
+            <img src="../imagenes/Iconos/redes_sociales/tiktok.png" alt="Logo Izquierda" class="logo-img">
+        </div>
+        <div class="logo-derecha">
+            <img src="../imagenes/Logos_de_web/logo.png" alt="Logo Derecha" class="logo-img">
+        </div>
+    </footer>
+<script src="script.js"></script>
+
+</body>
+
+</html>

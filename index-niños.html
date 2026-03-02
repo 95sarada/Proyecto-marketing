@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar Design</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+<!--Encabezado-->    
+<nav class="navbar-container">
+    <div class="menu" onclick="toggleMenu()" style="cursor: pointer;">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <div class="streetline">
+        <a href="index.html">
+        <img src="../imagenes/Logos_de_web/logo.png" alt="Logo"></a>
+    </div>
+
+<div id="sideMenu" class="sidebar">
+    <div class="sidebar-header">
+        <i class="fa-solid fa-xmark" onclick="toggleMenu()"></i>
+    </div>
+    <nav class="sidebar-nav">
+        <ul>
+            <li class="categoria">MUJERES</li>
+            <li class="sub-categoria"><a href="index_mujer_ropa.html">Ropa</a></li>
+            <li class="sub-categoria"><a href="index_mujer_calzado.html">Calzado</a></li>
+            <li class="categoria">HOMBRES</li>
+            <li class="sub-categoria"><a href="index-hombre-ropa.html">Ropa</a></li>
+            <li class="sub-categoria"><a href="index-hombre-ropa.html">Calzado</a></li>
+            <li class="categoria">NIÑOS</li>
+            <li class="sub-categoria"><a href="index_niños_ropa.html">Ropa</a></li>
+            <li class="sub-categoria"><a href="index_niños_calzado.html">Calzado</a></li>
+            <li class="categoria"><a href="index_marcas.html">MARCAS</a></li>
+        </ul>
+    </nav>
+</div>
+
+<div id="overlay" class="menu-overlay" onclick="toggleMenu()"></div>
+
+    <div class="right-corner">
+        <div class="buscar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <span>BUSCAR</span>
+        </div>
+
+        <div class="carrito">
+            <a href="carrito.html" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; align-items: center;">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span>CARRITO</span>
+            </a>
+        </div>
+    </div>
+</nav>
+
+<!-- CUERPO -->
+
+    <div style="width: 100%; margin: 0; padding: 0 5%; box-sizing: border-box;">
+        <div style="border: 1px solid black; padding: 10px; margin: 0 0 20px 0; font-weight: bold; text-transform: uppercase;">
+            MARCAS
+        </div>
+
+       <div class="grid-marcas">
+    <a href="index-marcas-nike.html" class="product-item"><div class="image-container"><img src="../imagenes/Marcas/NIKE/Logo/logo.jpg" alt=""></div></a>
+    <a href="index-marcas-adidas.html" class="product-item"><div class="image-container"><img src="../imagenes/Marcas/ADIDAS/LOGO/logo.webp" alt=""></div></a>
+    <a href="index-marcas-converse.html" class="product-item"><div class="image-container"><img src="../imagenes/Marcas/CONVERSE/LOGO/logo.png" alt=""></div></a>
+    <a href="index-marcas-jordan.html" class="product-item"><div class="image-container"><img src="../imagenes/Marcas/JORDAN/LOGO/logo.png" alt=""></div></a>
+    <a href="index-marcas-new balance.html" class="product-item"><div class="image-container"><img src="../imagenes/Marcas/NEW_BALANCE/LOGO/logo.jpg" alt=""></div></a>
+    <a href="index-marcas-timberland.html" class="product-item"><div class="image-container"><img src="../imagenes/Marcas/TIMBERLAND/LOGO/logo.png" alt=""></div></a>
+    <a href="index-marcas-puma.html" class="product-item"><div class="image-container"><img src="../imagenes/Marcas/PUMA/LOGO/logo.png" alt=""></div></a>
+    <a href="index-marcas-ugg.html" class="product-item"><div class="image-container"><img src="../imagenes/Marcas/UGG/LOGO/logo.png" alt=""></div></a>
+    <a href="index-marcas-vans.html" class="product-item"><div class="image-container"><img src="../imagenes/Marcas/VANS/LOGO/logo.png" alt=""></div></a>
+    <a href="index-marcas-the north face.html" class="product-item"><div class="image-container"><img src="../imagenes/Marcas/THENORTHFACE/Logo/logo.png" alt=""></div></a>
+    <a href="index-marcas-reebok.html" class="product-item"><div class="image-container"><img src="../imagenes/Marcas/REEBOK/Logo/log.png" alt=""></div></a>
+    <a href="index-marcas-asics.html" class="product-item"><div class="image-container"><img src="../imagenes/Marcas/ASICS/LOGO/logo.webp" alt=""></div></a>
+    <a href="index-marcas-nude project.html" class="product-item"><div class="image-container"><img src="../imagenes/Marcas/NUDE_PROJECT/Logo/logo.png" alt=""></div></a>
+    <a href="index-marcas-new era.html" class="product-item"><div class="image-container"><img src="../imagenes/Marcas/NEW ERA/Logo/new era logo.png" alt=""></div></a>
+    <a href="index-marcas-cold culture.html" class="product-item"><div class="image-container"><img src="../imagenes/Marcas/COLD_COLTURE/LOGO/logo.webp" alt=""></div></a>
+</div>
+    </div>
+
+
+    <!--Informacion-->
+<!--Informacion-->
+<a href="atencion-cliente.html"><h5 style="padding-left: 30px; padding-top: 50px;">ATENCION AL CLIENTE Y CONTACTANOS</h5></a>
+<a href="cookies.html"><h5 style="padding-left: 30px; padding-top: 8px;">POLITICAS DE PRIVACIDAD Y COOKIES</h5></a>
+
+    <!--Pie de pagina-->
+    <footer class="pie_hombre">
+        <div class="logos-izquierda">
+            <img src="../imagenes/Iconos/redes_sociales/face.png" alt="Logo Izquierda" class="logo-img">
+            <img src="../imagenes/Iconos/redes_sociales/insta.png" alt="Logo Izquierda" class="logo-img">
+            <img src="../imagenes/Iconos/redes_sociales/linke.png" alt="Logo Izquierda" class="logo-img">
+            <img src="../imagenes/Iconos/redes_sociales/tiktok.png" alt="Logo Izquierda" class="logo-img">
+        </div>
+        <div class="logo-derecha">
+            <img src="../imagenes/Logos_de_web/logo.png" alt="Logo Derecha" class="logo-img">
+        </div>
+    </footer>
+<script src="script.js"></script>
+
+</body>
+
+</html>

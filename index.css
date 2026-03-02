@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar Design</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<!--Encabezado-->    
+<nav class="navbar-container">
+    <div class="menu">
+        <i class="fa-solid fa-bars"></i>
+        <span></span>
+    </div>
+
+    <div class="streetline">
+            <a href="index.html">
+            <img src="../imagenes/Logos_de_web/logo.png" alt="Logo">
+            </a>
+        </div>
+
+    <div class="right-corner">
+        <div class="buscar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+             <span>BUSCAR</span>
+        </div>
+    </div>
+</nav>
+
+<!--cuerpo -->
+
+<!--Secciones-->
+<div class="seccion-images"> 
+    <div class="caja-imagen">
+    <a href="index_niños_ropa.html">
+        <img src="../imagenes/ropa_de_niño_9.2/imagen7.webp" alt="Hombre">
+        <div class="texto-interno">ROPA</div>
+    </a>
+    </div>
+ 
+
+    <div class="caja-imagen">
+        <a href="index_niños_calzado.html">
+            <img src="../imagenes/calzado_de_niño_9.3.1/imagen8.avif" alt="Hombre">
+            <div class="texto-interno">CALZADO</div>
+        </a>
+    </div>
+</div>
+
+
+
+<!--Pie de pagina-->
+<footer class="pie_hombre">
+    <div class="logos-izquierda">
+        <img src="../imagenes/Iconos/redes_sociales/face.png" alt="Logo Izquierda" class="logo-img">
+        <img src="../imagenes/Iconos/redes_sociales/insta.png" alt="Logo Izquierda" class="logo-img">
+        <img src="../imagenes/Iconos/redes_sociales/linke.png" alt="Logo Izquierda" class="logo-img">
+        <img src="../imagenes/Iconos/redes_sociales/tiktok.png" alt="Logo Izquierda" class="logo-img">
+    </div>
+    <div class="logo-derecha">
+        <img src="../imagenes/Logos_de_web/logo.png" alt="Logo Derecha" class="logo-img">
+    </div>
+</footer>
+
+
+</body>
+</html>

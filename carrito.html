@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atenciion al cliente</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<!--Encabezado-->    
+<nav class="navbar-container">
+    <div class="streetline">
+        <a href="index.html">
+            <img src="../imagenes/Logos_de_web/logo.png" alt="Logo">
+        </a>
+    </div>
+</nav>
+
+<main class="contacto-wrapper">
+    <section class="contacto-caja">
+        <h2>Contacta Con Nosotros</h2>
+        <ol class="lista-opciones">
+            <li>CHAT</li>
+            <li>PREGUNTAS</li>
+            <li>MÁNDANOS UN EMAIL</li>
+            <li>TELÉFONO</li>
+        </ol>
+    </section>
+
+    <section class="contacto-caja">
+        <h2>Contacta Con Nosotros</h2>
+        <div class="faq-section">
+            <p class="subtitulo-negrita">PREGUNTA</p>
+            <p class="pregunta">¿Tiene preguntas?</p>
+            <p>Visite nuestras FAQs para encontrar respuestas a las preguntas más frecuentes.</p>
+
+            <p class="pregunta">¿Cómo se hace un pedido online?</p>
+            <p>Puedes hacer un pedido fácilmente siguiendo estos pasos:</p>
+            <ol class="lista-pasos">
+                <li>Busca, elige y añade a la cesta de compra tu producto VANS favorito.</li>
+                <li>Selecciona el método de envío y de pago para completar el pedido.</li>
+                <li>Recibirás la confirmación por correo electrónico.</li>
+            </ol>
+            </div>
+    </section>
+
+    <section class="contacto-caja">
+        <h2>Contacta Con Nosotros</h2>
+        <div class="chat-info">
+            <p class="subtitulo-negrita">CHAT</p>
+            <p>Te respondemos antes que nadie! Chatea con nuestro equipo de 09:00 a 19:00 todos los días laborables.</p>
+        </div>
+
+        <form class="formulario-contacto" action="index.html" method="post">
+            <div class="fila-input">
+                <select><option>Categoría*</option></select>
+                <input type="text" placeholder="Objeto*">
+            </div>
+            <div class="fila-input">
+                <input type="text" placeholder="Nombre*">
+                <input type="text" placeholder="Apellidos*">
+            </div>
+            <div class="fila-input">
+                <input type="email" placeholder="Correo electrónico*">
+                <div class="telefono-group">
+                    <span class="prefijo">+34</span>
+                    <input type="tel" placeholder="Teléfono">
+                </div>
+            </div>
+            <input type="text" placeholder="Número de pedido" class="full-width">
+            <textarea placeholder="Mensaje*" rows="6"></textarea>
+            
+            <div class="checkbox-group">
+                <input type="checkbox" id="politica">
+                <label for="politica">Acepto la política y privacidad. <a href="#">Ver más.</a></label>
+            </div>
+
+            <button type="submit" class="btn-enviar">ENVIAR</button>
+        </form>
+    </section>
+</main>
+
+</body>
+</html>
